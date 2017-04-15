@@ -21,4 +21,4 @@ Bạn có thể thực hiện thao tác massage khắp cơ thể cho những v�
 
 Lưu ý khi sử dụng: Khi sử dụng không nên dùng quá lâu, khoảng 20 phút/ lần. Như vậy, động cơ tạo rung bên trong sẽ hoạt động bền bỉ hơn. Máy massage cầm tay chỉ có tác dụng thư giãn trong khoảng thời gian ngắn. Không nên lạm dụng vì những tác động của máy thường âm thầm chứ không xuất hiện ngay để người sử dụng nhận biết.
 
-**Xem giá từng sản phẩm tại: [sieumuanhanh.com/may-massage-cam-tay.html](http://sieumuanhanh.com/may-massage-cam-tay.html)**
+**Xem giá từng sản phẩm tại: [sieumuanhanh.com/may-massage-cam-tay.html](https://sieumuanhanh.com/may-massage-cam-tay.html)**
