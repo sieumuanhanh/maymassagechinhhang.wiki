@@ -1,4 +1,4 @@
-Máy massage mặt là thiết bị hỗ trợ chị em trong việc **[chăm sóc sức khỏe cho là da mặt](http://sieumuanhanh.com/may-massage-mat.html)** và làm đẹp một cách hiệu quả và tiết kiệm chi phí, thời gia, và công sức rất nhiều.
+Máy massage mặt là thiết bị hỗ trợ chị em trong việc **[chăm sóc sức khỏe cho là da mặt](https://sieumuanhanh.com/may-massage-mat.html)** và làm đẹp một cách hiệu quả và tiết kiệm chi phí, thời gia, và công sức rất nhiều.
 
 ## Thông tin chung của máy massage mặt:
 Máy massage mặt chính hãng luôn được trang bị các đầu massage hay bàn chải mềm, mịn, siêu mảnh nhằm làm tăng khả năng làm sạch da lên mức tối đa.
