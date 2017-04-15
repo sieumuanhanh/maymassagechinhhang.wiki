@@ -24,4 +24,4 @@ Không chỉ là massage, mà sản phẩm này còn chức năng day, rung và 
 
 Đây là dòng sản phẩm massage đang được sử dụng phổ biến và trở thành một phương pháp kì diệu trong việc chăm sóc và phục hồi sức khỏe. Ghế massage chính hãng giúp xoa dịu căng thẳng, làm lưu thông mạch huyết, làm cho cơ thể giải tỏa các áp lực thể chất và tinh thần. Ngoài ra, sử dụng thường còn hỗ trợ điều trị các căn bệnh gân cốt và phòng bệnh tim mạch.
 
-**Mua ghế matxa tại: [http://sieumuanhanh.com/ghe-massage.html](sieumuanhanh.com)**
+**Mua ghế matxa tại: [https://sieumuanhanh.com/ghe-massage.html](sieumuanhanh.com)**
