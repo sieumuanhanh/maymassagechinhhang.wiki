@@ -1,4 +1,4 @@
-**[Sieumuanhanh.com](http://sieumuanhanh.com)** - Máy massage vai lưng cổ là máy massage được phát triển và sản xuất dựa trên yêu cầu của con người trong việc phục hồi và chăm sóc sức khỏe giúp giảm huyết áp, tăng cường sức khỏe và giúp toàn hoàn máu tốt. 
+**[Sieumuanhanh.com](https://sieumuanhanh.com)** - Máy massage vai lưng cổ là máy massage được phát triển và sản xuất dựa trên yêu cầu của con người trong việc phục hồi và chăm sóc sức khỏe giúp giảm huyết áp, tăng cường sức khỏe và giúp toàn hoàn máu tốt. 
 Đau nhức các vùng lưng, vai, gáy,…thường có nguyên nhân chính là ngồi làm việc, nằm ngủ sai tư thế, làm việc hay chơi thể thao quá sức….gây nên. Hãy sử dụng ngay một chiếc máy massage vai lưng cổ tại nhà sẽ khiến cho bạn không còn lo lắng về điều đó nữa.
 
  ![](http://maymassagechinhhang.com/wp-content/uploads/2016/04/may-massage-vai-lung-co-beurer-mg-148-1.jpg)
