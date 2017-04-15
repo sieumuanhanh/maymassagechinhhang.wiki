@@ -36,4 +36,4 @@ Hiểu rõ những băn khoăn của khách hàng, Máy Massage Chính Hãng Gi�
 - Thương hiệu Mỹ gia công Trung Quốc 
 - Bảo hành 12 tháng, đổi mới trong vòng 3 tháng nếu lỗi kỹ thuật
 
-**Xem chi tiết các sản phẩm tại: [sieumuanhanh.com](http://sieumuanhanh.com/may-massage-bung.html)**
+**Xem chi tiết các sản phẩm tại: [sieumuanhanh.com](https://sieumuanhanh.com/may-massage-bung.html)**
