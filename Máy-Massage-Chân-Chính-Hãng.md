@@ -1,4 +1,4 @@
-[Sieumuanhanh.com](http://sieumuanhanh.com) - Khoa học hiện đại ngày nay đã chứng minh cho mọi người biết rằng đôi bàn chân là trái tim thứ hai của cơ thể. Vì các mô và các bộ phận khác của con người, tất cả đều được hướng tới một vùng nhất định trên đôi chân và liên hệ với nhau qua các kênh và các phần phụ giúp điều hòa trạng thái cân bằng của bản thân.
+[Sieumuanhanh.com](https://sieumuanhanh.com) - Khoa học hiện đại ngày nay đã chứng minh cho mọi người biết rằng đôi bàn chân là trái tim thứ hai của cơ thể. Vì các mô và các bộ phận khác của con người, tất cả đều được hướng tới một vùng nhất định trên đôi chân và liên hệ với nhau qua các kênh và các phần phụ giúp điều hòa trạng thái cân bằng của bản thân.
 
 Ngoài ra mỗi  đôi bàn chân còn có gần 7.000 đầu dây thần kinh và chúng có liên quan mật thiết tới hoạt động các cơ quan bên trong. Vì thế, nếu không có cách mát xa chân kịp thời, bạn sẽ luôn cảm thấy khó chịu, cơ thể uể oải và không muốn vận động.
 
